@@ -5,14 +5,14 @@
 
 <!-- TYPING ANIMATION -->
 <div align="center">
-  <a href="https://kamalpraneeth.github.io/kamal-portfolio/">
+  <a href="https://kamal-portfolio-one-beta.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=%3E_Initializing+AI+Models...;%3E_Deploying+Scalable+Backends...;%3E_Writing+Comprehensive+Tests...;%3E_STATUS:+Available+For+Hire" alt="Typing SVG" />
   </a>
 </div>
 
 <!-- QUICK LINKS -->
 <div align="center">
-  <a href="https://kamalpraneeth.github.io/kamal-portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-0A0A0F?style=for-the-badge&logo=vercel&logoColor=white&color=10B981" alt="Portfolio" /></a>
+  <a href="https://kamal-portfolio-one-beta.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-0A0A0F?style=for-the-badge&logo=vercel&logoColor=white&color=10B981" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/kamal-praneeth-batchu-352b68258"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:kamalpraneethbatchu@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
@@ -36,9 +36,9 @@ I bridge the gap between theoretical Machine Learning and production reality. I 
 </td>
 <td width="40%" align="center" valign="top">
 
-### 🏆 GitHub Trophies
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=kamalpraneeth&theme=radical&no-frame=true&no-bg=true&margin-w=15" width="100%" />
+### 🏆 Top Languages
+<a href="https://github.com/kamalpraneeth">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamalpraneeth&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" width="100%" />
 </a>
 
 </td>
