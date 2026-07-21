@@ -36,10 +36,13 @@ I bridge the gap between theoretical Machine Learning and production reality. I 
 </td>
 <td width="40%" align="center" valign="top">
 
-### 🏆 Top Languages
-<a href="https://github.com/kamalpraneeth">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamalpraneeth&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" width="100%" />
-</a>
+### 📜 Certifications
+<br>
+<img src="https://img.shields.io/badge/ServiceNow-CSA_Certified-032D42?style=flat-square&logo=servicenow" />
+<br><br>
+<img src="https://img.shields.io/badge/ServiceNow-CAD_Certified-032D42?style=flat-square&logo=servicenow" />
+<br><br>
+<img src="https://img.shields.io/badge/NPTEL-Intro_to_ML-FF9900?style=flat-square" />
 
 </td>
 </tr>
