@@ -1,28 +1,17 @@
-
-<!-- ====================================================== -->
-<!--                   PROFILE HEADER                       -->
-<!-- ====================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,50:10243B,100:163A59&height=200&section=header&text=Batchu%20Kamal%20Praneeth&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20%26%20Software%20Engineer&descSize=22&descAlignY=65" width="100%" alt="Professional profile banner"/>
+<img src="assets/profile-banner.svg" width="100%" alt="Batchu Kamal Praneeth — AI/ML & Software Engineer — Engineering Intelligent Systems" />
 
-### Engineering Intelligent Systems
-
-**AI & Generative AI · Software Engineering · Data Intelligence · Cloud · Enterprise Automation**
-
-![Graduate](https://img.shields.io/badge/B.Tech_AI%2FML-2026_Graduate-2563EB?style=flat-square)
-![Availability](https://img.shields.io/badge/Open_to-Full_Time_Opportunities-16A34A?style=flat-square)
-![Location](https://img.shields.io/badge/Location-India-334155?style=flat-square)
+<br/>
 
 <a href="https://kamal-portfolio-one-beta.vercel.app/">
-  <img src="https://img.shields.io/badge/Engineering_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Engineering_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Engineering Portfolio" />
 </a>
 <a href="https://linkedin.com/in/kamal-praneeth-batchu-352b68258">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
 </a>
 <a href="mailto:kamalpraneethbatchu@gmail.com">
-  <img src="https://img.shields.io/badge/Contact_Me-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email_Me-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Email to Batchu Kamal Praneeth" />
 </a>
 
 </div>
@@ -31,298 +20,134 @@
 
 ## About Me
 
-I build intelligent systems that turn complex problems into practical, reliable software solutions.
+I am a **2026 B.Tech Computer Science & Engineering (AI & ML) graduate** from Ramachandra College of Engineering (JNTUK), focused on building end-to-end AI-powered software, scalable backend services, and cloud-ready data platforms.
 
-I am a **2026 B.Tech Computer Science & Engineering (Artificial Intelligence and Machine Learning) graduate** from Ramachandra College of Engineering, affiliated with JNTUK.
+- **AI & Generative AI:** Predictive ML pipelines, SHAP explainability, hybrid RAG (`pgvector` + FTS), and LangGraph agent workflows with HITL governance.
+- **Backend & Microservices:** Production REST and SSE APIs using FastAPI, Java Spring Boot, PostgreSQL, and multi-tenant RBAC security.
+- **Data, Cloud & Automation:** Kimball star-schema ETL, Power BI semantic modeling, Terraform IaC, Docker/Kubernetes CI/CD, and ServiceNow ITSM automation.
 
-My engineering interests span the complete application lifecycle — from data ingestion, machine learning and intelligent automation to API development, frontend integration, cloud infrastructure, automated testing and deployment.
-
-I focus on:
-
-- Designing end-to-end AI-powered software applications.
-- Developing reliable backend services and REST APIs.
-- Building predictive analytics and data intelligence platforms.
-- Implementing agentic AI and retrieval-augmented generation.
-- Applying cloud-native development and MLOps practices.
-- Engineering intelligent enterprise workflows with ServiceNow.
-
-**Currently open to full-time graduate and entry-level engineering opportunities.**
-
----
-
-## Engineering Expertise
-
-| Domain | Technologies & Competencies |
-| :--- | :--- |
-| **Artificial Intelligence & ML** | Scikit-learn, TensorFlow, PyTorch, XGBoost, SHAP, NLP |
-| **Generative AI** | LLMs, Agentic AI, RAG, LangChain, LangGraph, Groq, pgvector |
-| **Software Engineering** | Python, Java, JavaScript, TypeScript, DSA, OOP |
-| **Backend Development** | FastAPI, Flask, Spring Boot, REST APIs, Microservices |
-| **Frontend Development** | React, Next.js, HTML, CSS |
-| **Data Science & Analytics** | Pandas, NumPy, SQL, Power BI, DAX, Power Query |
-| **Data Engineering** | ETL, Data Warehousing, PostgreSQL, MySQL, SQLite |
-| **Cloud & DevOps** | AWS, Docker, Kubernetes, Terraform, Helm, GitHub Actions |
-| **MLOps** | MLflow, Model Evaluation, Drift Monitoring, Model Governance |
-| **Software Quality** | Pytest, Vitest, Postman, API Testing, Test Automation |
-| **Enterprise Automation** | ServiceNow, ITSM, Workflow Automation, AI Governance |
+**Open to full-time entry-level opportunities across AI/ML, Generative AI, Software, Data, and Cloud Engineering.**
 
 ---
 
 ## Featured Engineering Projects
 
-### 01 — PredictIQ
+### 01 · PredictIQ — Enterprise Predictive Analytics & Cloud Intelligence Platform
 
-**Enterprise Predictive Analytics & Cloud Intelligence Platform**
+End-to-end multi-tenant analytics platform unifying predictive ML, Power BI semantic modeling, data engineering, MLOps, and Generative AI.
 
-An end-to-end, multi-tenant analytics platform integrating predictive machine learning, business intelligence, Generative AI, data engineering and MLOps.
+- **ML & Explainability:** Four holdout-evaluated pipelines with SHAP attributions — IBM Telco Churn (`XGBoost 0.8391` test ROC-AUC), 5-model walk-forward Sales Forecasting, RFM K-Means Segmentation, and WDBC Isolation Forest Anomaly Detection (`0.9318` ROC-AUC).
+- **BI & Data Engineering:** Multi-tenant CSV/Excel/JSON ingestion with SHA-256 deduplication and Pandera validation into a PostgreSQL 16 Kimball star schema, feeding a compiled Power BI Desktop model (`.pbix` / `.pbip`, `11` tables, `62` DAX measures across `5` pages).
+- **GenAI, MLOps & Cloud Verification:** Groq + `pgvector` RAG & read-only NL-to-SQL (`0.9778` live eval), persistent MLflow registry + Evidently drift checks, ephemeral AWS verification via Terraform `1.11.2` (`39` resources across `10` services, cleanly destroyed), `LocalStack 3.8`, `kind` Kubernetes/Helm, `51/51` Pytest tests, and `8` CI/CD workflows.
 
-**Engineering highlights**
+**Stack:** `Python 3.12` `FastAPI` `React 18` `TypeScript` `PostgreSQL 16` `pgvector` `XGBoost` `SHAP` `Power BI` `MLflow` `Groq` `AWS` `Terraform` `Docker` `Kubernetes`
 
-- Automated ETL pipelines supporting CSV, Excel and JSON datasets.
-- Customer churn prediction achieving **83.91% test ROC-AUC** on the IBM Telco benchmark.
-- Sales forecasting, customer segmentation and anomaly detection.
-- SHAP-based model explainability.
-- Five interactive Power BI dashboards.
-- GPT-OSS integration, pgvector RAG and natural-language-to-SQL.
-- MLflow model governance and drift monitoring.
-- Tenant-isolated data access with JWT authentication and RBAC.
-- Infrastructure validation using Terraform.
-- Docker, Kubernetes, Helm and GitHub Actions CI/CD.
-- **52 backend tests, 5 frontend tests and 8 successful CI jobs.**
-
-**Technology stack**
-
-`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `XGBoost` `SHAP` `Power BI` `MLflow` `Groq` `AWS` `Docker` `Kubernetes` `Terraform`
-
-<a href="https://github.com/kamalpraneeth/predictiq-cloud-analytics-mlops">
-  <img src="https://img.shields.io/badge/Source_Code-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
-</a>
-<a href="https://predictiq-cloud-analytics.onrender.com">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=render&logoColor=white" alt="Live demo"/>
-</a>
+**Links:** [Source Code](https://github.com/kamalpraneeth/predictiq-cloud-analytics-mlops) · [Live Demo](https://predictiq-cloud-analytics.onrender.com) · [OpenAPI Docs](https://predictiq-cloud-analytics.onrender.com/docs)
 
 ---
 
-### 02 — Enterprise Knowledge Intelligence Assistant (EKIA)
+### 02 · Enterprise Knowledge Intelligence Assistant (EKIA)
 
-**Agentic AI & Retrieval-Augmented Generation Platform**
+Permission-aware enterprise RAG and agentic AI platform transforming organizational documents into citation-grounded answers.
 
-An enterprise knowledge intelligence system designed to transform documents into actionable, citation-grounded insights.
+- **Hybrid RAG & Neural Retrieval:** Combines `768d` Google Gemini dense embeddings (`gemini-embedding-001`) in `pgvector` HNSW with PostgreSQL GIN Full-Text Search via Reciprocal Rank Fusion (RRF) and SQL-enforced 4-tier document ACLs.
+- **Agent Orchestration & Failover:** Compiled 6-node LangGraph `StateGraph` with Human-in-the-Loop (HITL) approvals, `[Source N]` citation validation, and Groq `openai/gpt-oss-120b` inference with automatic `429` failover.
+- **Verification:** `100% (15/15)` pass rate and `100%` citation validity on the independent `v3_unseen` evaluation benchmark, `83/83` Pytest tests (`88%` coverage), `5/5` Vitest tests, `9/9` live Playwright E2E journeys, and `3/3` CI jobs.
 
-**Engineering highlights**
+**Stack:** `Python 3.12` `FastAPI` `Next.js 16.5` `TypeScript` `LangGraph` `Hybrid RAG` `Gemini Embeddings` `Groq` `PostgreSQL 16` `pgvector` `Docker` `Pytest`
 
-- Intelligent document ingestion and retrieval.
-- LangGraph-based agentic AI orchestration.
-- GPT-OSS integration through Groq.
-- PostgreSQL and pgvector-powered retrieval.
-- Citation validation and access controls.
-- Human-in-the-loop governance.
-- **100% retrieval hit rate on a 15-question unseen evaluation dataset.**
-- **83 passing automated tests with 88% code coverage.**
-
-**Technology stack**
-
-`Python` `FastAPI` `LangGraph` `LangChain` `Groq` `Next.js` `PostgreSQL` `pgvector` `Neon` `Docker` `Pytest`
-
-<a href="https://github.com/kamalpraneeth/enterprise-knowledge-intelligence-assistant">
-  <img src="https://img.shields.io/badge/Source_Code-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
-</a>
+**Links:** [Source Code](https://github.com/kamalpraneeth/enterprise-knowledge-intelligence-assistant) · [Live Demo](https://enterprise-knowledge-intelligence-a.vercel.app) · [OpenAPI Docs](https://ekia-backend.onrender.com/docs)
 
 ---
 
-### 03 — Enterprise AI ServiceNow Operations Platform
+### 03 · Enterprise AI ServiceNow Operations Platform
 
-**Intelligent ITSM & Enterprise Automation**
+Governed ITSM automation platform pairing a ServiceNow Scoped Application with a FastAPI AI Gateway.
 
-An AI-powered enterprise operations platform integrating ServiceNow incident management, intelligent routing and governed workflow automation.
+- **ServiceNow Scoped App (`x_snc_ai_ops`):** Implements `IntakeAPI.js` Scripted REST API, `AIOpsIncidentEngine.js` Script Include, `AIOpsAutoEscalation.js` Business Rule, and `u_ai_audit_trail` compliance logging while preserving ServiceNow as the system of record.
+- **Confidence-Routed Triage:** Three-tier routing (`>=90%` auto-create incident, `70–89%` manager HITL review console, `<70%` manual triage) backed by TF-IDF duplicate detection, KB recommendations, and Groq `llama-3.3-70b` insights.
+- **Verification:** `9/9` automated Pytest unit and API gateway tests passing with Docker support.
 
-**Engineering highlights**
+**Stack:** `ServiceNow` `Scoped App` `Python` `FastAPI` `JavaScript` `Groq` `TF-IDF` `REST APIs` `Docker` `Pytest`
 
-- AI-powered incident intake gateway.
-- ServiceNow REST API integration.
-- Three-tier confidence-based routing.
-- Intelligent duplicate detection.
-- Human-in-the-loop review and escalation.
-- AI decision traceability and governance audit trails.
-
-**Technology stack**
-
-`ServiceNow` `Python` `FastAPI` `JavaScript` `REST APIs` `ITSM` `Workflow Automation`
-
-<a href="https://github.com/kamalpraneeth/enterprise-ai-servicenow-platform">
-  <img src="https://img.shields.io/badge/Source_Code-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
-</a>
+**Links:** [Source Code](https://github.com/kamalpraneeth/enterprise-ai-servicenow-platform) · [Live Demo](https://enterprise-ai-servicenow-platform.vercel.app)
 
 ---
 
-### 04 — AI Customer Support Platform
+### 04 · AI Customer Support Platform
 
-**Intelligent Ticket Classification & Generative AI**
+Automated customer support triage platform combining classical ML, NLP, multimodal vision, and Responsible AI guardrails.
 
-An intelligent customer support application combining machine learning, NLP and Generative AI to automate support workflows.
+- **Hybrid Classification & RAG:** Pairs TF-IDF + Logistic Regression classification, DistilBERT + LoRA fine-tuning, and VADER sentiment scoring with category-boosted TF-IDF RAG and Groq LLaMA-3.1 response generation (with deterministic fallback).
+- **Multimodal & Responsible AI:** Optional YOLOv8 + EasyOCR screenshot text extraction, prompt-injection defense, PII flagging, post-generation heuristic evaluation, and HITL escalation.
+- **Verification:** Dockerized FastAPI backend with GitHub Actions CI and `192+` automated Pytest tests.
 
-**Engineering highlights**
+**Stack:** `Python` `FastAPI` `Scikit-learn` `DistilBERT` `TF-IDF RAG` `Groq` `YOLOv8` `EasyOCR` `SQLite` `Docker` `Pytest`
 
-- Machine learning-based ticket classification.
-- NLP-powered sentiment analysis.
-- LLM-assisted response generation.
-- FastAPI backend and RESTful services.
-- Frontend and backend integration.
-- Docker containerization and automated testing.
-- GitHub Actions CI/CD workflows.
-
-**Technology stack**
-
-`Python` `FastAPI` `Scikit-learn` `NLP` `Groq` `React` `JavaScript` `SQLite` `Docker` `Pytest`
-
-<a href="https://github.com/kamalpraneeth/ai-support-platform">
-  <img src="https://img.shields.io/badge/Source_Code-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
-</a>
+**Links:** [Source Code](https://github.com/kamalpraneeth/ai-support-platform) · [Live Demo](https://ai-support-platform-2xnp.onrender.com)
 
 ---
 
-### 05 — Financial Microservices Platform
+### 05 · P2P & Payroll Platform — Java Spring Boot Financial Microservices
 
-**Java Spring Boot & Backend Engineering**
+Decoupled Procure-to-Pay and Payroll microservices platform paired with a route-split React 19 financial console.
 
-A financial software engineering project focused on peer-to-peer transactions, payroll workflows and modular backend architecture.
+- **Bounded Microservices:** Three independent Java 17 / Spring Boot 3.x services (`procurement-service :8081`, `invoice-finance-service :8082`, `payroll-service :8083`) communicating over REST with `422`/`503` upstream fault isolation.
+- **Data Integrity & Frontend Performance:** Enforces database unique-key idempotency on `(employee_id, pay_month)` to prevent duplicate payroll runs and applies `React.lazy` code splitting (reducing initial bundle size from `791 kB` to `394 kB`).
+- **Verification:** `48` JUnit 5 unit and integration tests (`16` per microservice) with Docker Compose orchestration.
 
-**Engineering focus**
+**Stack:** `Java 17` `Spring Boot 3.x` `React 19` `TypeScript` `Tailwind CSS` `TanStack Query` `REST APIs` `Docker` `JUnit 5`
 
-- Java and Spring Boot development.
-- Modular backend services.
-- RESTful API integration.
-- Financial transaction and payroll workflows.
-- Object-oriented application design.
-
-**Technology stack**
-
-`Java` `Spring Boot` `REST APIs` `Microservices` `OOP`
-
-<a href="https://github.com/kamalpraneeth/p2p-payroll-platform">
-  <img src="https://img.shields.io/badge/Source_Code-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/>
-</a>
+**Links:** [Source Code](https://github.com/kamalpraneeth/p2p-payroll-platform) · [Live Demo](https://p2p-payroll-platform.vercel.app)
 
 ---
 
-## Engineering Achievements
+## Core Engineering Stack
+
+| Domain | Technologies & Competencies |
+| :--- | :--- |
+| **AI & Machine Learning** | Scikit-learn, XGBoost, PyTorch, TensorFlow, DistilBERT, SHAP, Isolation Forest, VADER |
+| **Generative AI & Agents** | LangGraph, LangChain, Hybrid RAG (`pgvector` + GIN FTS), Gemini Embeddings, Groq LLM, NL-to-SQL |
+| **Languages & Frameworks** | Python, TypeScript, Java 17, JavaScript, SQL, FastAPI, Spring Boot 3.x, React 18/19, Next.js 16.5 |
+| **Data, Analytics & BI** | PostgreSQL 16, `pgvector`, Pandas, NumPy, Pandera, Kimball Star Schema, Power BI (`.pbix` / DAX) |
+| **Cloud, MLOps & DevOps** | AWS, Terraform, LocalStack, Docker, Kubernetes (`kind` / Helm), MLflow, Evidently, Prometheus, Grafana, GitHub Actions |
+| **Quality & Enterprise** | Pytest, JUnit 5, Vitest, Playwright, ServiceNow (`x_snc_ai_ops`, Scripted REST, ITSM) |
+
+---
+
+## Experience, Education & Certifications
+
+**Experience**
+- **AI/ML Virtual Intern** — *EXCELR (APSCHE)* · Jun 2024 – Aug 2024
+  Engineered NumPy/Pandas preprocessing pipelines, cross-validation hyperparameter tuning, and Pytest evaluation baselines in Linux/Agile workflows.
+- **Web Development Intern** — *CSEDGE* · May 2024 – Jun 2024
+  Built RESTful API endpoints and Express.js services with JWT authentication, database integration, and Git pull-request workflows.
+
+**Education & Certifications**
+- **B.Tech in Computer Science & Engineering (AI & ML)** — Ramachandra College of Engineering, JNTUK (2022 – Apr 2026)
+
+<img src="https://img.shields.io/badge/ServiceNow-Certified_System_Administrator_(CSA)-0B182B?style=flat-square" alt="ServiceNow Certified System Administrator" />
+<img src="https://img.shields.io/badge/ServiceNow-Certified_Application_Developer_(CAD)-1D4ED8?style=flat-square" alt="ServiceNow Certified Application Developer" />
+
+- **NPTEL (IIT Kharagpur)** — Introduction to Machine Learning
+- **Coursera** — Python Programming · **Great Learning** — Artificial Intelligence & Machine Learning
+
+---
+
+## GitHub Activity & Metrics
 
 <div align="center">
 
-| Metric | Achievement |
-| :--- | :---: |
-| Featured Engineering Projects | **5** |
-| PredictIQ Churn Prediction ROC-AUC | **83.91%** |
-| Interactive Power BI Dashboards | **5** |
-| PredictIQ Backend & Frontend Tests | **57 Passed** |
-| EKIA Automated Tests | **83 Passed** |
-| EKIA Code Coverage | **88%** |
-| EKIA Retrieval Evaluation | **15/15** |
-
-</div>
-
----
-
-## Technology Stack
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css&perline=10" alt="Programming languages"/>
-
-### AI, Machine Learning & Data
-
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,postgres,mysql,sqlite&perline=10" alt="AI and data technologies"/>
+<img src="assets/github-stats.svg" width="425" alt="GitHub overview statistics for kamalpraneeth" />
+<img src="assets/top-languages.svg" width="425" alt="Most used programming languages across kamalpraneeth repositories" />
 
 <br/>
 
-![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
-![XGBoost](https://img.shields.io/badge/XGBoost-2563EB?style=flat-square)
-
-### Application Development
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,spring,react,nextjs,nodejs&perline=10" alt="Application development"/>
-
-### Cloud, DevOps & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,git,github,githubactions,vercel&perline=10" alt="Cloud and DevOps"/>
-
-### Testing & Enterprise Automation
-
-<img src="https://skillicons.dev/icons?i=postman,selenium,vitest&perline=10" alt="Testing tools"/>
+<img src="https://streak-stats.demolab.com?user=kamalpraneeth&theme=github-dark-blue&hide_border=true" width="440" alt="GitHub contribution streak statistics for kamalpraneeth" />
 
 <br/>
 
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-032D42?style=flat-square)
-![ITSM](https://img.shields.io/badge/ITSM-334155?style=flat-square)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2563EB?style=flat-square)
-
-</div>
-
----
-
-## Professional Experience
-
-### Artificial Intelligence & Machine Learning Intern
-
-**EXCELR — APSCHE** | June 2024 – August 2024
-
-- Machine learning workflows and model evaluation.
-- Data preprocessing and analytical problem-solving.
-- Python-based machine learning development.
-
-### Web Development Intern
-
-**CSEDGE** | May 2024 – June 2024
-
-- Web application development.
-- Frontend and backend integration.
-- Application debugging and functional testing.
-
----
-
-## Education & Certifications
-
-**Bachelor of Technology — Computer Science & Engineering (AI & ML)**
-
-Ramachandra College of Engineering, affiliated with JNTUK
-
-2022 – 2026
-
-### Professional Certifications
-
-![CSA](https://img.shields.io/badge/ServiceNow-Certified_System_Administrator-032D42?style=for-the-badge)
-![CAD](https://img.shields.io/badge/ServiceNow-Certified_Application_Developer-032D42?style=for-the-badge)
-
-- NPTEL — Introduction to Machine Learning
-- Coursera — Python Programming
-- Great Learning — Artificial Intelligence & Machine Learning
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kamalpraneeth&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics"/>
-
-<img src="https://streak-stats.demolab.com?user=kamalpraneeth&theme=github-dark-blue&hide_border=true" width="49%" alt="GitHub contribution streak"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamalpraneeth&layout=compact&theme=github_dark&hide_border=true&langs_count=8" width="45%" alt="Most used languages"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kamalpraneeth&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
+<img src="assets/contribution-graph.svg" width="100%" alt="Weekly GitHub contribution activity graph for kamalpraneeth over the last 12 months" />
 
 </div>
 
@@ -330,32 +155,18 @@ Ramachandra College of Engineering, affiliated with JNTUK
 
 ## Let's Connect
 
-I am interested in full-time engineering opportunities, technical collaborations and meaningful software development projects.
-
-**Career interests**
-
-AI/ML Engineering · Generative AI · Software Engineering · Data Science · Backend Development · Cloud & MLOps · Enterprise Automation
-
-**Preferred locations**
-
-Hyderabad · Bengaluru · Chennai · Remote
+Interested in full-time software engineering, AI/ML, Generative AI, data, or cloud engineering roles across **Hyderabad · Bengaluru · Chennai · Remote**.
 
 <div align="center">
 
 <a href="https://kamal-portfolio-one-beta.vercel.app/">
-  <img src="https://img.shields.io/badge/Explore_My_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Explore_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Portfolio" />
 </a>
 <a href="https://linkedin.com/in/kamal-praneeth-batchu-352b68258">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
 <a href="mailto:kamalpraneethbatchu@gmail.com">
-  <img src="https://img.shields.io/badge/Send_an_Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Send_Email-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Email" />
 </a>
-
-<br/><br/>
-
-**Driven by curiosity. Grounded in engineering. Focused on impact.**
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,50:10243B,100:163A59&height=70&section=footer" width="100%" alt="Footer"/>
 
 </div>
