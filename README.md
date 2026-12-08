@@ -126,8 +126,7 @@ Decoupled Procure-to-Pay and Payroll microservices platform paired with a route-
 **Education & Certifications**
 - **B.Tech in Computer Science & Engineering (AI & ML)** — Ramachandra College of Engineering, JNTUK (2022 – Apr 2026)
 
-<img src="https://img.shields.io/badge/ServiceNow-Certified_System_Administrator_(CSA)-0B182B?style=flat-square" alt="ServiceNow Certified System Administrator" />
-<img src="https://img.shields.io/badge/ServiceNow-Certified_Application_Developer_(CAD)-1D4ED8?style=flat-square" alt="ServiceNow Certified Application Developer" />
+<img src="https://img.shields.io/badge/ServiceNow-Certified_System_Administrator_(CSA)-0B182B?style=flat-square" alt="ServiceNow Certified System Administrator" /> <img src="https://img.shields.io/badge/ServiceNow-Certified_Application_Developer_(CAD)-1D4ED8?style=flat-square" alt="ServiceNow Certified Application Developer" />
 
 - **NPTEL (IIT Kharagpur)** — Introduction to Machine Learning
 - **Coursera** — Python Programming · **Great Learning** — Artificial Intelligence & Machine Learning
@@ -138,8 +137,7 @@ Decoupled Procure-to-Pay and Payroll microservices platform paired with a route-
 
 <div align="center">
 
-<img src="assets/github-stats.svg" width="425" alt="GitHub overview statistics for kamalpraneeth" />
-<img src="assets/top-languages.svg" width="425" alt="Most used programming languages across kamalpraneeth repositories" />
+<img src="assets/github-stats.svg" width="405" alt="GitHub overview statistics for kamalpraneeth" /> <img src="assets/top-languages.svg" width="405" alt="Most used programming languages across kamalpraneeth repositories" />
 
 <br/>
 
